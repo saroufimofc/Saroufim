@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+
+<title>SAROUFIM DJ</title>
+
+<style>
+/* BARON FONT */
+@font-face {
+    font-family: 'BaronNeue';
+    src: url('BaronNeue.otf') format('opentype');
+}
+
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: black;
+    color: white;
+}
+
+/* HERO */
+header {
+    height: 100vh;
+    background: url("1.JPG") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* OVERLAY */
+header::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.65);
+}
+
+/* HERO LOGO IMAGE */
+.hero-logo {
+    max-width: 400px;
+    width: 80%;
+    z-index: 2;
+}
+
+/* HERO TEXT */
+.hero {
+    text-align: center;
+    z-index: 2;
+    animation: fadeIn 2s ease;
+}
+
+.tagline {
+    margin-top: 15px;
+    font-size: 18px;
+    opacity: 0.85;
+}
+
+.btn {
+    margin-top: 25px;
+    display: inline-block;
+    background: white;
+    color: black;
+    padding: 15px 35px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: gray;
+}
+
+/* SECTIONS */
+section {
+    padding: 90px 20px;
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing: 4px;
+}
+
+/* GALLERY */
+.gallery, .logo-download {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.gallery-item, .logo-item {
+    text-align: center;
+}
+
+.gallery img, .logo-download img {
+    width: 260px;
+    border-radius: 12px;
+    transition: 0.4s;
+}
+
+.gallery img:hover, .logo-download img:hover {
+    transform: scale(1.08);
+}
+
+/* DOWNLOAD BUTTON */
+.download-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.download-btn:hover {
+    background: gray;
+}
+
+/* FLOAT BUTTON */
+.book-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: white;
+    color: black;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SOCIAL LINKS */
+.social a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.social a:hover {
+    color: gray;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(40px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* RULES AND ATTENTION */
+.rules, .attention {
+    background: #111;
+    border-radius: 12px;
+    padding: 30px 20px;
+    margin: 50px auto;
+    max-width: 900px;
+    line-height: 1.6;
+}
+
+.rules h3, .attention h3 {
+    margin-bottom: 15px;
+    text-decoration: underline;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="hero">
+        <!-- BIG TRANSPARENT LOGO -->
+        <img src="logo2.png" class="hero-logo" alt="SAROUFIM Logo">
+        <p class="tagline">OPEN FORMAT DJ • COMMERCIAL • HOUSE • WITH MC CJ</p>
+        <a href="https://wa.me/96171923486" class="btn">BOOK NOW</a>
+    </div>
+</header>
+
+<section>
+    <h2>ABOUT</h2>
+    <p>
+        SAROUFIM is a DJ delivering high-energy sets, blending commercial hits with house music.
+        Known for controlling the crowd and creating unforgettable atmospheres.
+    </p>
+    <p>
+        He performs with his MC, CJ, to make sure every party has energy and hype throughout the night.
+        Whether it’s a club, private party, or special event, SAROUFIM ensures a professional and unforgettable experience.
+    </p>
+</section>
+
+<section>
+    <h2>GALLERY</h2>
+    <div class="gallery">
+        <div class="gallery-item">
+            <img src="1.JPG" alt="Gallery 1">
+            <a href="1.JPG" download class="download-btn">Download</a>
+        </div>
+        <div class="gallery-item">
+            <img src="2.JPG" alt="Gallery 2">
+            <a href="2.JPG" download class="download-btn">Download</a>
+        </div>
+        <div class="gallery-item">
+            <img src="3.JPG" alt="Gallery 3">
+            <a href="3.JPG" download class="download-btn">Download</a>
+        </div>
+        <div class="gallery-item">
+            <img src="4.JPG" alt="Gallery 4">
+            <a href="4.JPG" download class="download-btn">Download</a>
+        </div>
+        <div class="gallery-item">
+            <img src="5.JPG" alt="Gallery 5">
+            <a href="5.JPG" download class="download-btn">Download</a>
+        </div>
+        <div class="gallery-item">
+            <img src="6.JPG" alt="Gallery 6">
+            <a href="6.JPG" download class="download-btn">Download</a>
+        </div>
+        <div class="gallery-item">
+            <img src="7.JPG" alt="Gallery 7">
+            <a href="7.JPG" download class="download-btn">Download</a>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>LOGO DOWNLOAD</h2>
+    <div class="logo-download">
+        <div class="logo-item">
+            <img src="logo2.png" alt="SAROUFIM Transparent Logo">
+            <a href="logo2.png" download class="download-btn">Download Logo</a>
+        </div>
+    </div>
+</section>
+
+<section class="rules">
+    <h3>RULES</h3>
+    <ul>
+        <li>The sound system must be nice and high-quality.</li>
+        <li>The deposit payment must be paid within 3 days after posting the flier.</li>
+        <li>MC CJ must always perform with SAROUFIM, so a microphone should be available with the sound system.</li>
+    </ul>
+</section>
+
+<section class="attention">
+    <h3>ATTENTION</h3>
+    <p>
+        If you are in need of a sound system, DJ equipment, flier designer, or a location for your party/event,
+        you can also contact SAROUFIM. We provide professional support to make your event unforgettable.
+    </p>
+</section>
+
+<section>
+    <h2>FOLLOW</h2>
+    <div class="social">
+        <a href="https://www.instagram.com/saroufim.ofc" target="_blank">Instagram</a>
+        <a href="https://www.tiktok.com/@saroufim.official" target="_blank">TikTok</a>
+    </div>
+</section>
+
+<section>
+    <h2>CONTACT</h2>
+    <p>WhatsApp: 71923486</p>
+    <p>Email: saroufim100@gmail.com</p>
+</section>
+
+<a href="https://wa.me/96171923486" class="book-btn">BOOK</a>
+
+</body>
+</html>
